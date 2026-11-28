@@ -1,6 +1,9 @@
 # 🌌 AnimeVerse: End-to-End Business Intelligence & Content Analytics
 ---
 
+[![Architecture diagram of mahmoudnadr122/end-to-end-anime-market-intelligence-powerbi](https://gitdiagram.com/mahmoudnadr122/end-to-end-anime-market-intelligence-powerbi/diagram.png)](https://gitdiagram.com/mahmoudnadr122/end-to-end-anime-market-intelligence-powerbi?utm_source=readme&utm_medium=picture)
+
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/mahmoudnadr122/end-to-end-anime-market-intelligence-powerbi?utm_source=readme&utm_medium=badge)
 
 ## 📖 Table of Contents 
 
